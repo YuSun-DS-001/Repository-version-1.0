@@ -12,3 +12,5 @@ This repository is used to practice a standard Git workflow.
 
 - Completed the first local Git commit.
 - Added a `.gitignore` file for local temporary files.
+
+- Practiced editing a file by hand.
