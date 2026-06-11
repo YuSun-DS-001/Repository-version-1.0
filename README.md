@@ -1,16 +1,38 @@
-# Git Practice Project
+# Paper Research Materials
 
-This repository is used to practice a standard Git workflow.
+This GitHub repository stores selected shareable materials for an academic paper project.
 
-## First Goals
+The complete paper project is managed locally. Manuscript drafts, private notes, submission files, reviewer documents, and sensitive data should not be uploaded here.
 
-- Initialize a Git repository.
-- Track project files with commits.
-- Learn how to inspect history and changes.
+## What Belongs Here
 
-## Practice Log
+- Reproducible analysis scripts.
+- Environment and dependency notes.
+- Selected figures and tables.
+- Non-sensitive result summaries.
+- Data documentation or safe example data.
 
-- Completed the first local Git commit.
-- Added a `.gitignore` file for local temporary files.
+## What Does Not Belong Here
 
-- Practiced editing a file by hand.
+- Manuscript `.docx` drafts.
+- Submission letters.
+- Reviewer documents.
+- Private research notes.
+- Raw or sensitive data.
+- Passwords, tokens, or API keys.
+
+## Structure
+
+- `analysis/`: shareable analysis scripts.
+- `data/`: data documentation and safe example data.
+- `environment/`: dependency and software-version notes.
+- `figures/`: selected shareable figures.
+- `tables/`: selected shareable tables.
+- `results/`: selected non-sensitive outputs.
+
+## Update Workflow
+
+1. Copy selected files from the local paper workspace into this repository.
+2. Run `git status` inside `github-share/`.
+3. Review the changed files carefully.
+4. Commit and push to GitHub.

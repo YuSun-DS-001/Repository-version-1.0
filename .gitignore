@@ -1,1 +1,26 @@
+# Local temp files
 .Rhistory
+.RData
+.RDataTmp
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+
+# Never upload manuscript drafts or private submission files here.
+*.docx
+*.doc
+~$*.docx
+manuscript/
+submission/
+reviews/
+private/
+
+# Usually local-only unless explicitly approved.
+data/raw/
+
+# Credentials
+.env
+*.key
+*.pem
